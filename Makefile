@@ -5,7 +5,7 @@ all:
 	$(CXX) $(SRC) -o $(EXE)
 
 debug:
-	$(CXX) $(SRC) -g -o $(EXE)
+	$(CXX) $(SRC) -g -o -Wall -Wextra $(EXE)
 
 run: debug
 	./$(EXE)
